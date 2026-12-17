@@ -1,0 +1,11 @@
+plyer
+certifi
+yt-dlp>=2024.12.13
+yt-dlp-ejs
+youtube_dl
+pycurl
+Pillow
+pystray
+awesometkinter
+packaging
+distro; platform_system == "Linux"
